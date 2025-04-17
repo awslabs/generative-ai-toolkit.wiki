@@ -1,0 +1,1 @@
+1. The Web UI doesn't look nice in dark mode
